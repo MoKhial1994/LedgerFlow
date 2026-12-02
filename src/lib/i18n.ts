@@ -1,0 +1,58 @@
+export type AppLocale = 'en' | 'ar';
+
+const DICTIONARY: Record<AppLocale, Record<string, string>> = {
+  en: {
+    brand: 'LedgerFlow',
+    dashboard: 'Dashboard',
+    entities: 'Entities',
+    ledger: 'Expenses',
+    invoices: 'AI Invoices',
+    reports: 'Reports',
+    safety: 'Data Safety',
+    quickAdd: 'Quick Add',
+    totalSpent: 'Total Spent',
+    transactions: 'Transactions',
+    forecast: 'Next Period Forecast',
+    momChange: '30-Day Change',
+    recentTransactions: 'Recent Transactions',
+    budgetVsActual: 'Budget vs Actual',
+    spendOverTime: 'Spend Over Time',
+    offlineMode: 'Offline Mode',
+    onlineMode: 'Online',
+    syncNow: 'Sync Queue',
+    pendingOps: 'pending sync',
+    updatingData: 'Updating local storage safely...',
+    updatingDesc: 'Flushing pending offline changes and running forward-only local migrations without wiping your records.',
+    noData: 'No expenses recorded yet',
+    logFirst: 'Log First Expense',
+  },
+  ar: {
+    brand: 'ليدجر فلو',
+    dashboard: 'لوحة التحكم',
+    entities: 'الكيانات',
+    ledger: 'المصروفات',
+    invoices: 'فواتير الذكاء الاصطناعي',
+    reports: 'التقارير',
+    safety: 'أمان البيانات',
+    quickAdd: 'إضافة سريعة',
+    totalSpent: 'إجمالي الإنفاق',
+    transactions: 'المعاملات',
+    forecast: 'توقعات الفترة القادمة',
+    momChange: 'التغير الشهري',
+    recentTransactions: 'أحدث المعاملات',
+    budgetVsActual: 'الميزانية مقابل الفعلي',
+    spendOverTime: 'الإنفاق عبر الزمن',
+    offlineMode: 'وضع عدم الاتصال',
+    onlineMode: 'متصل',
+    syncNow: 'مزامنة الطابور',
+    pendingOps: 'بانتظار المزامنة',
+    updatingData: 'جارٍ تحديث التخزين المحلي بأمان...',
+    updatingDesc: 'تتم مزامنة العمليات المعلقة وتشغيل الترحيل المحلي دون فقدان أي بيانات.',
+    noData: 'لا توجد مصروفات مسجلة بعد',
+    logFirst: 'سجل أول مصروف',
+  },
+};
+
+export function t(locale: AppLocale, key: string): string {
+  return DICTIONARY[locale]?.[key] ?? DICTIONARY.en[key] ?? key;
+}

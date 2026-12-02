@@ -1,0 +1,6 @@
+{
+  "name": "LedgerFlow",
+  "description": "Unified entity-agnostic expense tracking platform with AI invoice extraction, offline-first sync, and safe data preservation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
